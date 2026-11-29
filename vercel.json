@@ -32,5 +32,15 @@
       "destination": "/contact.html",
       "permanent": false
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/lilt-guide",
+      "destination": "/api/lilt-guide"
+    },
+    {
+      "source": "/lilt-guide.html",
+      "destination": "/api/lilt-guide"
+    }
   ]
 }

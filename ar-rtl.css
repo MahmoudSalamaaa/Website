@@ -61,3 +61,8 @@ html[dir="rtl"] .mediq-story h2{line-height:1.45}
 /* Arabic edition: keep the floating actions in the corner opposite the text column */
 html[dir="rtl"] .ms-chat-launch{right:auto!important;left:18px!important;bottom:68px!important}
 html[dir="rtl"] .ms-cmd-trigger{right:auto!important;left:18px!important;bottom:18px!important}
+
+/* decorative Latin wordmarks must not mirror in RTL */
+html[dir="rtl"] .architecture-page .architecture-hero::before{
+  direction:ltr;unicode-bidi:isolate;right:auto;left:-.04em
+}

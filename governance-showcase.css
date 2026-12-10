@@ -20,3 +20,9 @@
   .gov-jump .wrap{flex-wrap:wrap!important;overflow:visible!important;gap:7px!important}
   .gov-jump a{flex:0 1 auto!important}
 }
+/* contrast repair: the discipline band is dark, so its heading must stay white (global .section-title !important was winning) */
+.gov-discipline .section-title{color:#fff!important}
+.gov-discipline .section-copy{color:#b8cad3!important}
+/* site-finale gives .gov-rule pale note-card fills, so their text must be ink, not the band's white */
+.gov-discipline .gov-rule h3{color:#10263b!important}
+.gov-discipline .gov-rule p{color:#4f6474!important}

@@ -507,3 +507,7 @@ body footer .footer-title{font-size:clamp(1.7rem,3.2vw,3rem)!important;line-heig
   }
   body .mediq-flagship .mediq-node:hover{transform:translateY(-2px)!important;box-shadow:0 14px 26px rgba(4,26,38,.18)!important}
 }
+
+/* note-coloured cards carry ink text, never white */
+.featured-card,.featured-card h3,.featured-card p,.featured-card .registry-id,.featured-card .registry-type{color:var(--final-ink)!important}
+.featured-card .registry-type{background:rgba(16,38,59,.07)!important}

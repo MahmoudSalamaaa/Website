@@ -1,0 +1,76 @@
+/* ==========================================================================
+   SITE POLISH 2026 — one shared design layer
+   Loaded after the page stylesheets. Unifies the primitives that drifted
+   between pages: section rhythm, card surfaces, kickers, buttons, links.
+   Typography and colour come from the existing tokens.
+   ========================================================================== */
+:root{
+  --pl-radius:22px;
+  --pl-radius-sm:14px;
+  --pl-line:rgba(16,38,59,.10);
+  --pl-line-soft:rgba(16,38,59,.07);
+  --pl-shadow:0 14px 40px rgba(16,38,59,.075);
+  --pl-shadow-lg:0 26px 70px rgba(16,38,59,.12);
+  --pl-ink:#10263b;
+  --pl-muted:#4f6474;
+  --pl-accent:#0a6b76;
+  --pl-ease:cubic-bezier(.2,.7,.3,1);
+}
+
+/* ---- card surfaces: one radius, one border, one shadow ---- */
+.case,.project-card,.featured-card,.gov-card,.gov-win,.gov-rule,
+.technology-card,.tech-category,.registry-card,.evidence-card,
+.architecture-card,.decision-card,.domain-card,.contact-channel,
+.metric,.stat,.portfolio-note,.truth-note,.operating-steps article,
+.mediq-node,.recognition-strip-items article,.timeline-content{
+  border-radius:var(--pl-radius)!important;
+  box-shadow:var(--pl-shadow);
+  transition:transform .22s var(--pl-ease),box-shadow .22s var(--pl-ease),border-color .22s var(--pl-ease)
+}
+@media (hover:hover){
+  .case:hover,.project-card:hover,.featured-card:hover,.gov-card:hover,
+  .technology-card:hover,.tech-category:hover,.registry-card:hover,
+  .evidence-card:hover,.architecture-card:hover,.decision-card:hover,
+  .domain-card:hover,.contact-channel:hover,.metric:hover,.stat:hover{
+    transform:translateY(-3px);
+    box-shadow:var(--pl-shadow-lg);
+    border-color:rgba(10,107,118,.22)
+  }
+}
+
+/* ---- kickers / eyebrows: one rhythm, colour stays with the page ---- */
+.kicker,.eyebrow,.ey,.mq-eyebrow,.section-kicker{
+  font-size:11px;line-height:1.2;font-weight:800;
+  letter-spacing:.15em;text-transform:uppercase
+}
+
+/* ---- buttons: one size, one shape, one motion ---- */
+.btn,.button,.cta .btn,.section-action a.btn{
+  min-height:46px;padding:0 22px;border-radius:999px;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  font-weight:700;letter-spacing:.01em;
+  transition:transform .2s var(--pl-ease),box-shadow .2s var(--pl-ease),background .2s var(--pl-ease),color .2s var(--pl-ease)
+}
+@media (hover:hover){.btn:hover,.button:hover{transform:translateY(-2px)}}
+
+/* ---- inline links ---- */
+.section-action a,.context-link,.read-more{
+  text-underline-offset:3px;font-weight:700
+}
+
+/* ---- section rhythm on the long-form pages ---- */
+@media (min-width:900px){
+  .section{padding-block:clamp(56px,6vw,86px)}
+}
+
+/* ---- images never overflow their card ---- */
+.card img,.case img,.project-card img,.featured-card img,.technology-card img,
+.tech-category img,.registry-card img,.evidence-card img{
+  max-width:100%;height:auto;border-radius:calc(var(--pl-radius) - 6px)
+}
+
+/* ---- floating actions: never overlap each other on a phone ---- */
+@media (max-width:600px){
+  .ms-cmd-trigger{right:12px!important;bottom:12px!important}
+  .ms-chat-launch{right:12px!important;bottom:66px!important}
+}

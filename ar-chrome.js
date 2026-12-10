@@ -53,7 +53,10 @@
     const skip = document.querySelector('.skip-link');
     if (skip) skip.textContent = 'تخطَّ إلى المحتوى';
     const launch = document.querySelector('.ms-chat-launch');
-    if (launch) launch.setAttribute('aria-label', 'اسأل محمود');
+    if (launch) {
+      launch.setAttribute('aria-label', 'اسأل محمود');
+      launch.textContent = 'اسأل محمود';
+    }
     const trigger = document.querySelector('.ms-cmd-trigger');
     if (trigger) trigger.textContent = 'بحث';
     // re-run once the shared components finish rendering

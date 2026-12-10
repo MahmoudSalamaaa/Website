@@ -7,7 +7,10 @@
     'Executive Brief':'الملخص التنفيذي','Insights':'رؤى','Digital Business Card':'بطاقة العمل الرقمية',
     "LET'S TALK →":'لنتحدث',"LET'S TALK":"لنتحدث",'Menu':'القائمة','Start a conversation →':'ابدأ حواراً',
     'Skip to content':'تخطَّ إلى المحتوى','Skip to main content':'تخطَّ إلى المحتوى الرئيسي',
-    'Ask Mahmoud':'اسأل محمود','Search':'بحث'
+    'Ask Mahmoud':'اسأل محمود','Search':'بحث','CV Center':'مركز السيرة الذاتية','Email':'البريد',
+    'Recruiter Start':'ابدأ من هنا','Mahmoud Salama':'محمود سلامة',
+    'Mahmoud Salama · Cairo, Egypt':'محمود سلامة · القاهرة، مصر',
+    'Systems · Architecture · Delivery · Impact':'أنظمة · معمارية · تسليم · أثر'
   };
   const ar = (s) => {
     const k = s.replace(/\s+/g,' ').trim();
@@ -57,6 +60,18 @@
       launch.setAttribute('aria-label', 'اسأل محمود');
       launch.textContent = 'اسأل محمود';
     }
+    const fixHeadline = () => {
+      document.querySelectorAll('.ms-global-footer div, footer div, .ms-global-footer span, footer span').forEach((d) => {
+        if (d.children.length > 1) return;
+        const t = d.textContent.replace(/\s+/g, ' ').trim();
+        if (t === 'Technology leadership grounded in real delivery.') {
+          d.innerHTML = 'قيادة تقنية قائمة على <em>تسليم حقيقي.</em>';
+        }
+      });
+    };
+    fixHeadline();
+    setTimeout(() => { localise(document.querySelector('.ms-global-footer')); localise(document.querySelector('footer')); fixHeadline(); }, 700);
+    setTimeout(() => { localise(document.querySelector('.ms-global-footer')); localise(document.querySelector('footer')); fixHeadline(); }, 1800);
     const trigger = document.querySelector('.ms-cmd-trigger');
     if (trigger) trigger.textContent = 'بحث';
     // re-run once the shared components finish rendering

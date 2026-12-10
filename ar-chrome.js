@@ -63,6 +63,8 @@
     setTimeout(() => {
       localise(document.querySelector('.site-global-nav'));
       localise(document.querySelector('.ms-global-footer'));
+      const chip = document.querySelector('.ms-chat-launch');
+      if (chip) { chip.textContent = 'اسأل محمود'; chip.setAttribute('aria-label', 'اسأل محمود'); }
     }, 600);
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run, {once:true});

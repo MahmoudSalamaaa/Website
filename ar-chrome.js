@@ -5,7 +5,7 @@
     'Recognition':'التكريم','More':'المزيد','Technology Capabilities':'القدرات التقنية',
     'National Contributions':'المساهمات الوطنية','Evidence Registry':'سجل الأدلة','FAQ':'الأسئلة الشائعة',
     'Executive Brief':'الملخص التنفيذي','Insights':'رؤى','Digital Business Card':'بطاقة العمل الرقمية',
-    "LET'S TALK →":'لنتحدث ←','LET\'S TALK':"لنتحدث ←",'Menu':'القائمة','Start a conversation →':'ابدأ حواراً ←',
+    "LET'S TALK →":'لنتحدث',"LET'S TALK":"لنتحدث",'Menu':'القائمة','Start a conversation →':'ابدأ حواراً',
     'Skip to content':'تخطَّ إلى المحتوى','Skip to main content':'تخطَّ إلى المحتوى الرئيسي',
     'Ask Mahmoud':'اسأل محمود','Search':'بحث'
   };

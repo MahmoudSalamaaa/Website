@@ -346,3 +346,5 @@
 .site-global-nav .site-desktop-links>a,.site-global-nav .site-more>summary{color:#4f6474}
 .site-global-nav .site-mobile-secondary-label{color:#5a6f7d}
 .site-global-nav .site-mobile-panel a{color:#42596b}
+
+:root{--final-muted:#4f6474}

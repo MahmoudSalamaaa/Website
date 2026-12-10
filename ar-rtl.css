@@ -66,3 +66,10 @@ html[dir="rtl"] .ms-cmd-trigger{right:auto!important;left:18px!important;bottom:
 html[dir="rtl"] .architecture-page .architecture-hero::before{
   direction:ltr;unicode-bidi:isolate;right:auto;left:-.04em
 }
+
+/* the top CTA must render in the Arabic face, no tracking, no truncation */
+html[dir="rtl"] .site-contact,html[dir="rtl"] .site-mobile-contact,html[dir="rtl"] .pill{
+  font-family:"IBM Plex Sans Arabic",system-ui,sans-serif!important;
+  letter-spacing:0!important;text-transform:none!important;
+  white-space:nowrap;text-overflow:clip;overflow:visible;min-width:0;
+}

@@ -1,6 +1,6 @@
 /* Technologies — coherent executive palette, loaded after all global styles.
    One family: ink/navy + cobalt + teal, with amber used only as a restrained accent. */
-:root{--tech-ink:#10263b;--tech-navy:#15384f;--tech-cobalt:#244f8f;--tech-blue:#315f9f;--tech-teal:#0e7f88;--tech-cyan:#14b8c9;--tech-amber:#f2bd3f;--tech-paper:#f6f9fa;--tech-muted:#526879}
+:root{--tech-ink:#10263b;--tech-navy:#15384f;--tech-cobalt:#244f8f;--tech-blue:#315f9f;--tech-teal:#0e7f88;--tech-cyan:#14b8c9;--tech-amber:#f2bd3f;--tech-paper:#f6f9fa;--tech-muted:#45596b}
 
 /* Shared card language */
 body .technology-categories .category-grid .tech-category{border:1px solid rgba(16,38,59,.13)!important;box-shadow:0 16px 38px rgba(16,38,59,.075)!important;color:var(--tech-ink)!important}
@@ -81,5 +81,5 @@ body .v5-toolkit-section .kicker{color:#79e1e5!important}
 body .v5-toolkit-section .section-title{color:#fff!important}
 body .v5-toolkit-section .section-copy{color:#d7e5ea!important}
 body .v5-toolkit-grid article{background:rgba(255,255,255,.96)!important;border:1px solid rgba(255,255,255,.18)!important;color:#10263b!important;box-shadow:0 16px 38px rgba(0,0,0,.12)!important}
-body .v5-toolkit-grid article small,body .v5-toolkit-grid article:nth-child(2) small{color:#087f91!important}
+body .v5-toolkit-grid article small,body .v5-toolkit-grid article:nth-child(2) small{color:#0a6b76!important}
 body .v5-toolkit-tags span{background:#eef8f8!important;border:1px solid rgba(15,169,181,.16)!important;color:#284a5d!important}

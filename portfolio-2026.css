@@ -110,7 +110,13 @@
 /* ---------- section index ---------- */
 .pf-index{background:var(--pf-white);border-top:1px solid var(--pf-line-soft);border-bottom:1px solid var(--pf-line-soft)}
 .pf-index .pf-wrap{
-  display:grid;grid-template-columns:repeat(9,minmax(0,1fr));padding:0;counter-reset:pfidx
+  position:relative;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));
+  padding:34px 0 22px;counter-reset:pfidx
+}
+.pf-index .pf-wrap::before{
+  content:"On this page";position:absolute;left:0;top:12px;
+  font:800 9.5px/1 Sora,Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--pf-muted)
 }
 .pf-index a{
   position:relative;display:flex;flex-direction:column;gap:7px;align-items:flex-start;

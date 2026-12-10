@@ -3,7 +3,7 @@
 /* Unified public-site polish — shared visual language across pages */
 :root{
   --u-ink:#10263b;--u-ink-2:#173a4d;--u-muted:#5f7380;--u-line:rgba(16,38,59,.11);
-  --u-paper:#fbfaf4;--u-white:#fff;--u-teal:#0f9cab;--u-teal-soft:#e7f7f6;
+  --u-paper:#fbfaf4;--u-white:#fff;--u-teal:#0a6b76;--u-teal-soft:#e7f7f6;
   --u-gold:#e7b64b;--u-gold-soft:#fff4d7;--u-coral:#ef745f;--u-coral-soft:#ffede8;
   --u-green:#55b987;--u-green-soft:#e8f7ee;--u-blue:#5c91d9;--u-blue-soft:#eaf2fd;
   --u-shadow:0 16px 42px rgba(16,38,59,.08);--u-shadow-lg:0 28px 72px rgba(16,38,59,.12);

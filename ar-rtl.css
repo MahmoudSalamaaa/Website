@@ -48,6 +48,10 @@ html[dir="rtl"] ul,html[dir="rtl"] ol{padding-inline-start:1.2em;padding-inline-
 /* floating actions in Arabic */
 html[dir="rtl"] .ms-chat-launch::after{content:'اسأل محمود'}
 html[dir="rtl"] .ms-cmd-trigger{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}
+@media (max-width:600px){
+  html[dir="rtl"] .ms-chat-launch{right:auto!important;left:12px!important;bottom:12px!important}
+  html[dir="rtl"] .ms-cmd-trigger{right:12px!important;left:auto!important;bottom:12px!important}
+}
 /* brand wordmark */
 html[dir="rtl"] .site-brand span,html[dir="rtl"] .mark span{letter-spacing:0;font-family:"IBM Plex Sans Arabic",sans-serif}
 /* headline scale tuned for Arabic */

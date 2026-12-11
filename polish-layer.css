@@ -72,5 +72,4 @@
 /* ---- floating actions: never overlap each other on a phone ---- */
 @media (max-width:600px){
   .ms-cmd-trigger{right:12px!important;bottom:12px!important}
-  .ms-chat-launch{right:12px!important;bottom:66px!important}
 }

@@ -7,7 +7,7 @@
     'Executive Brief':'الملخص التنفيذي','Insights':'رؤى','Digital Business Card':'بطاقة العمل الرقمية',
     "LET'S TALK →":'لنتحدث',"LET'S TALK":"لنتحدث",'Menu':'القائمة','Start a conversation →':'ابدأ حواراً',
     'Skip to content':'تخطَّ إلى المحتوى','Skip to main content':'تخطَّ إلى المحتوى الرئيسي',
-    'Ask Mahmoud':'اسأل محمود','Search':'بحث','CV Center':'مركز السيرة الذاتية','Email':'البريد',
+    'Search':'بحث','CV Center':'مركز السيرة الذاتية','Email':'البريد',
     'Recruiter Start':'ابدأ من هنا','Mahmoud Salama':'محمود سلامة',
     'Mahmoud Salama · Cairo, Egypt':'محمود سلامة · القاهرة، مصر',
     'Systems · Architecture · Delivery · Impact':'أنظمة · معمارية · تسليم · أثر'
@@ -55,11 +55,6 @@
     if (brandImg) brandImg.setAttribute('src','/kms-logo-original.png');
     const skip = document.querySelector('.skip-link');
     if (skip) skip.textContent = 'تخطَّ إلى المحتوى';
-    const launch = document.querySelector('.ms-chat-launch');
-    if (launch) {
-      launch.setAttribute('aria-label', 'اسأل محمود');
-      launch.textContent = 'اسأل محمود';
-    }
     const fixHeadline = () => {
       document.querySelectorAll('.ms-global-footer div, footer div, .ms-global-footer span, footer span').forEach((d) => {
         if (d.children.length > 1) return;
@@ -78,8 +73,6 @@
     setTimeout(() => {
       localise(document.querySelector('.site-global-nav'));
       localise(document.querySelector('.ms-global-footer'));
-      const chip = document.querySelector('.ms-chat-launch');
-      if (chip) { chip.textContent = 'اسأل محمود'; chip.setAttribute('aria-label', 'اسأل محمود'); }
     }, 600);
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run, {once:true});

@@ -48,8 +48,6 @@ html[dir="rtl"] ul,html[dir="rtl"] ol{padding-inline-start:1.2em;padding-inline-
 /* floating actions in Arabic */
 html[dir="rtl"] .ms-cmd-trigger{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}
 @media (max-width:600px){
-  html[dir="rtl"] .ms-chat-launch::after{content:'اسأل محمود'}
-  html[dir="rtl"] .ms-chat-launch{right:auto!important;left:12px!important;bottom:12px!important}
   html[dir="rtl"] .ms-cmd-trigger{right:12px!important;left:auto!important;bottom:12px!important}
 }
 /* brand wordmark */
@@ -59,7 +57,6 @@ html[dir="rtl"] .hero-copy h1{font-size:clamp(1.9rem,3.6vw,3.1rem);line-height:1
 html[dir="rtl"] .mediq-story h2{line-height:1.45}
 
 /* Arabic edition: keep the floating actions in the corner opposite the text column */
-html[dir="rtl"] .ms-chat-launch{right:auto!important;left:18px!important;bottom:68px!important}
 html[dir="rtl"] .ms-cmd-trigger{right:auto!important;left:18px!important;bottom:18px!important}
 
 /* decorative Latin wordmarks must not mirror in RTL */

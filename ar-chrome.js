@@ -10,7 +10,13 @@
     'Search':'بحث','CV Center':'مركز السيرة الذاتية','Email':'البريد',
     'Recruiter Start':'ابدأ من هنا','Mahmoud Salama':'محمود سلامة',
     'Mahmoud Salama · Cairo, Egypt':'محمود سلامة · القاهرة، مصر',
-    'Systems · Architecture · Delivery · Impact':'أنظمة · معمارية · تسليم · أثر'
+    'Systems · Architecture · Delivery · Impact':'أنظمة · معمارية · تسليم · أثر',
+    'VIEW BY TARGET ROLE':'الاختيار حسب الدور المستهدف',
+    'CV PDF':'السيرة PDF','Cover Letter':'خطاب التقديم','Executive Portfolio':'الملف التنفيذي',
+    'CV PDF ↗':'السيرة PDF','Cover Letter ↗':'خطاب التقديم','Executive Portfolio ↗':'الملف التنفيذي',
+    'CTO / CDTO':'CTO / CDTO','CIO / IT Director':'CIO / مدير تقنية المعلومات',
+    'Enterprise Architecture':'المعمارية المؤسسية','Program Director / Head of Delivery':'مدير برامج / رئيس التسليم',
+    'Software Engineering & Applications':'هندسة البرمجيات والتطبيقات'
   };
   const ar = (s) => {
     const k = s.replace(/\s+/g,' ').trim();
@@ -66,7 +72,8 @@
     };
     fixHeadline();
     setTimeout(() => { localise(document.querySelector('.ms-global-footer')); localise(document.querySelector('footer')); fixHeadline(); }, 700);
-    setTimeout(() => { localise(document.querySelector('.ms-global-footer')); localise(document.querySelector('footer')); fixHeadline(); }, 1800);
+    setTimeout(() => { localise(document.querySelector('.ms-global-footer')); localise(document.querySelector('footer')); localise(document.querySelector('.ms-role-switcher')); fixHeadline(); }, 1800);
+    localise(document.querySelector('.ms-role-switcher'));
     const trigger = document.querySelector('.ms-cmd-trigger');
     if (trigger) trigger.textContent = 'بحث';
     // re-run once the shared components finish rendering

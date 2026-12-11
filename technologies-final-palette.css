@@ -83,3 +83,8 @@ body .v5-toolkit-section .section-copy{color:#d7e5ea!important}
 body .v5-toolkit-grid article{background:rgba(255,255,255,.96)!important;border:1px solid rgba(255,255,255,.18)!important;color:#10263b!important;box-shadow:0 16px 38px rgba(0,0,0,.12)!important}
 body .v5-toolkit-grid article small,body .v5-toolkit-grid article:nth-child(2) small{color:#0a6b76!important}
 body .v5-toolkit-tags span{background:#eef8f8!important;border:1px solid rgba(15,169,181,.16)!important;color:#284a5d!important}
+
+/* the close band is dark, so its heading must not take the global ink .section-title */
+.technology-close .section-title{color:#fff!important}
+.technology-close h2{color:#fff!important}
+.technology-close p{color:#c8d7df!important}

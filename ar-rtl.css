@@ -70,3 +70,9 @@ html[dir="rtl"] .site-contact,html[dir="rtl"] .site-mobile-contact,html[dir="rtl
   letter-spacing:0!important;text-transform:none!important;
   white-space:nowrap;text-overflow:clip;overflow:visible;min-width:0;
 }
+
+/* Keep numeric claims (18+, 200+, 38K+) reading left-to-right inside Arabic text */
+html[dir="rtl"] .add-stat b,
+html[dir="rtl"] .stat b,
+html[dir="rtl"] .kpi b,
+html[dir="rtl"] .metric b{direction:ltr;unicode-bidi:isolate;text-align:right}

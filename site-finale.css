@@ -512,3 +512,6 @@ body footer .footer-title{font-size:clamp(1.7rem,3.2vw,3rem)!important;line-heig
 /* note-coloured cards carry ink text, never white */
 .featured-card,.featured-card h3,.featured-card p,.featured-card .registry-id,.featured-card .registry-type{color:var(--final-ink)!important}
 .featured-card .registry-type{background:rgba(16,38,59,.07)!important}
+
+/* the mq-award link sits on a pale amber pill; keep its label readable */
+.mq-award a{color:#10263b!important;border-color:rgba(16,38,59,.28)!important;font-weight:700}

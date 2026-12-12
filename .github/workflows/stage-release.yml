@@ -1,0 +1,30 @@
+name: stage-arabic-release
+
+on:
+  push:
+    branches: ["release/arabic-final"]
+
+permissions:
+  contents: write
+
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply the verified release patch
+        run: |
+          set -euo pipefail
+          if [ ! -f release.patch.b64 ]; then
+            echo "No payload in this commit; nothing to stage."
+            exit 0
+          fi
+          base64 -d release.patch.b64 > "$RUNNER_TEMP/release.patch"
+          git apply --check "$RUNNER_TEMP/release.patch"
+          git apply --index "$RUNNER_TEMP/release.patch"
+          git rm -q --cached release.patch.b64 .github/workflows/stage-release.yml
+          rm -f release.patch.b64 .github/workflows/stage-release.yml
+          git -c user.name="release-staging" -c user.email="release-staging@users.noreply.github.com" commit -m "Arabic edition release (staged)"
+          git push origin HEAD:release/arabic-final

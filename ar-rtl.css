@@ -82,3 +82,7 @@ html[dir="rtl"] .metric b{direction:ltr;unicode-bidi:isolate;text-align:right}
 
 /* Arabic: section-index label from portfolio-2026.css */
 .pf-index .pf-wrap::before{content:"في هذه الصفحة" !important;letter-spacing:0 !important;left:auto !important;right:0 !important;text-transform:none !important}
+
+/* Arabic: keep the skip link off-screen until it is focused */
+html[dir="rtl"] .skip-link{position:fixed !important;top:-9999px !important;bottom:auto !important;left:auto !important;right:12px !important;transform:none !important;z-index:100000 !important}
+html[dir="rtl"] .skip-link:focus,html[dir="rtl"] .skip-link:focus-visible{top:12px !important}

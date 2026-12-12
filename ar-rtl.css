@@ -79,3 +79,6 @@ html[dir="rtl"] .metric b{direction:ltr;unicode-bidi:isolate;text-align:right}
 
 /* Arabic: keep the projects hero watermark numeric claim reading 200+, not +200 */
 .projects-type-hero::before{direction:ltr;unicode-bidi:isolate}
+
+/* Arabic: section-index label from portfolio-2026.css */
+.pf-index .pf-wrap::before{content:"في هذه الصفحة" !important;letter-spacing:0 !important;left:auto !important;right:0 !important;text-transform:none !important}

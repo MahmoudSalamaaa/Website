@@ -86,3 +86,9 @@ html[dir="rtl"] .metric b{direction:ltr;unicode-bidi:isolate;text-align:right}
 /* Arabic: keep the skip link off-screen until it is focused */
 html[dir="rtl"] .skip-link{position:fixed !important;top:-9999px !important;bottom:auto !important;left:auto !important;right:12px !important;transform:none !important;z-index:100000 !important}
 html[dir="rtl"] .skip-link:focus,html[dir="rtl"] .skip-link:focus-visible{top:12px !important}
+
+/* Arabic: decorative CSS labels that were still English */
+.architecture-hero::before{content:"المعمارية" !important;letter-spacing:0 !important;font-family:inherit !important}
+body.architecture-page .case-stack .arch-case:first-child::before{content:"دراسة معمارية رئيسية" !important;letter-spacing:0 !important;font-family:inherit !important}
+.experience-hero::before,.experience-hero::after{font-family:inherit !important;letter-spacing:0 !important}
+.experience-hero::after{content:"مهندس ← قائد ← معماري ← تنفيذي" !important;font-family:inherit !important;letter-spacing:0 !important;right:auto !important;left:-36px !important}

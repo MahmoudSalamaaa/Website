@@ -76,3 +76,6 @@ html[dir="rtl"] .add-stat b,
 html[dir="rtl"] .stat b,
 html[dir="rtl"] .kpi b,
 html[dir="rtl"] .metric b{direction:ltr;unicode-bidi:isolate;text-align:right}
+
+/* Arabic: keep the projects hero watermark numeric claim reading 200+, not +200 */
+.projects-type-hero::before{direction:ltr;unicode-bidi:isolate}
